@@ -8,7 +8,9 @@ No (not yet, anyway).
 
 ####How can I access automatically generated UI elements from the function whose arguments define them? (Examples: Correct unreasonable parameters provided by the user; enable/disable elements depending on a checkbox)
 
-A VRL component can request access to UI elements. 
+A VRL component can request access to UI elements. Since the current version of VRL (`0.4.2.x`) uses Swing as UI toolkit one can use everything provided by Swing, e.g., enable/disable UI elements.
+
+> **NOTE** Interacting with the UI directly is not recommended! Only use it if absolutely necessary. Future versions of VRL may use a different UI toolkit (we have plans to migrate from Swing to JavaFX). Compatibility is not guaranteed!
 
 **Example 1: (Accessing Object Representations)**
 
