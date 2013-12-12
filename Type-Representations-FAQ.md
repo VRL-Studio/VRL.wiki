@@ -2,7 +2,7 @@
 
 Use the `"load-folder-dialog"`style.
 
-####Is it possible to supply a keyword=value option for the `"selection"` representation style which will select a specific index of the given selectables, e.g.: `options="selected=1"?`
+####Is it possible to supply a keyword=value option for the `"selection"` representation style which will select a specific index of the given selectables, e.g.: `options="selected=1"`?
 
 No (not yet, anyway).
 
