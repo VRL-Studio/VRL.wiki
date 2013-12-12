@@ -17,11 +17,12 @@ A VRL component can request access to UI elements.
     
       private static final long serialVersionUID=1;
     
-      @OutputInfo(name="Object Name")
-      public String accessUI(ObjectRequest oReq){
-        DefaultObjectRepresentation d;
-        return oReq.getObject().getName();
-      }
+          @OutputInfo(name="Object Name")
+          public String accessUI(ObjectRequest oReq){
+            DefaultObjectRepresentation d = oReq.getObject();
+            d.setBorder( VSwingUtil.createDebugBorder() )
+            return oReq.getObject().getName();
+          }
     }
 
 
