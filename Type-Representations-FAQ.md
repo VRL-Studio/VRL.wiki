@@ -12,8 +12,8 @@ A VRL component can request access to UI elements.
 
 **Example 1: (Accessing Object Representations)**
 
-    @ComponentInfo(name="VisualObject - Sample", category="Custom")
-    class VisualObjectSample implements Serializable {
+    @ComponentInfo(name="Object Representation Sample", category="Custom")
+    class ObjectRepresentationSample implements Serializable {
     
       private static final long serialVersionUID=1;
     
