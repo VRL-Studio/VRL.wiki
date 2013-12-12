@@ -26,6 +26,8 @@ A VRL component can request access to UI elements.
         }
     }
 
+[[resources/img/accessing-orep-01.png|align=center]]
+
 ![Accessing Object Representations](resources/img/accessing-orep-01.png)
 
     
