@@ -79,3 +79,37 @@ A VRL component can request access to UI elements. Since the current version of 
     }
 
 [[resources/img/accessing-trep-01.png|alt=<br>Accessing Type Representations|align=center|width=450px]]
+
+##### What does the method `getValueAsCode()` exactly do? Should every custom type representation provide it?
+
+The method `getValueAsCode()` returns the code fragment that is necessary to create an instance of the represented type that is eqivalent to the visual state of the type representation, e.g., the content of a text field.
+
+This is necessary to allow VRL-Studio to create sourcecode that is equivalent to a visually defined component.
+
+**Example 1**
+
+[[resources/img/code-generation-01.png|alt=<br>Visual Component|align=center|width=450px]]
+
+Here is the corresponding source code that describes the visually defined workflow:
+
+    public void run(  ) {
+        
+        // instances
+        eu.mihosoft.vrl.user.AddIntegers obj0 = new eu.mihosoft.vrl.user.AddIntegers();
+        eu.mihosoft.vrl.user.SampleClass obj1 = new eu.mihosoft.vrl.user.SampleClass();
+
+        // variable declarations
+        java.lang.Integer v0 = null;
+
+        // method calls
+        obj1.println( "Hello" );
+        v0 = obj0.add( 2, 3 );
+        obj0.add( v0, 1 );
+
+    }
+
+The `getValueAsCode()` method is necessary to transform the string and the numbers to a code representation. Even though it looks simple the process is not trivial. For example, the string may contain special characters such as `"` that need to be escaped.
+
+> **NOTE** If the method does not create valid code this will damage the VRL project! Always carefully design and test your implementations of this method!
+
+
