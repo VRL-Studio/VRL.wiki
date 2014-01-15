@@ -84,7 +84,7 @@ A VRL component can request access to UI elements. Since the current version of 
 
 The method `getValueAsCode()` returns the code fragment that is necessary to create an instance of the represented type that is eqivalent to the visual state of the type representation, e.g., the content of a text field.
 
-This is necessary to allow VRL-Studio to create sourcecode that is equivalent to a visually defined component.
+This is necessary to allow VRL-Studio to create source code that is equivalent to a visually defined component.
 
 **Example:**
 
@@ -110,7 +110,7 @@ Here is the corresponding source code that describes the visually defined workfl
 
 The `getValueAsCode()` method is necessary to transform the string and the numbers to a code representation. Even though it looks simple the process is not trivial. For example, the string may contain special characters such as `"` that need to be escaped.
 
-**`getValueAsCode()` implementation for `String` values that escapes characters if necessary:**
+**`getValueAsCode()` implementation for `String` values that escapes special characters:**
 
     @Override
     public String getValueAsCode() {
