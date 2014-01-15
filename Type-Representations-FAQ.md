@@ -86,7 +86,7 @@ The method `getValueAsCode()` returns the code fragment that is necessary to cre
 
 This is necessary to allow VRL-Studio to create sourcecode that is equivalent to a visually defined component.
 
-**Example 1**
+**Example:**
 
 [[resources/img/code-generation-01.png|alt=<br>Visual Component|align=center|width=450px]]
 
@@ -109,6 +109,14 @@ Here is the corresponding source code that describes the visually defined workfl
     }
 
 The `getValueAsCode()` method is necessary to transform the string and the numbers to a code representation. Even though it looks simple the process is not trivial. For example, the string may contain special characters such as `"` that need to be escaped.
+
+**`getValueAsCode()` implementation for `String` values that escapes characters if necessary:**
+
+    @Override
+    public String getValueAsCode() {
+        return "\""
+                + VLangUtils.addEscapesToCode(getValue().toString()) + "\"";
+    }
 
 > **NOTE** If the method does not create valid code this will damage the VRL project! Always carefully design and test your implementations of this method!
 
