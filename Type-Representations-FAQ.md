@@ -118,6 +118,8 @@ The `getValueAsCode()` method is necessary to transform the string and the numbe
                 + VLangUtils.addEscapesToCode(getValue().toString()) + "\"";
     }
 
+For complex types it's necessary to call a constructor or a factory method.
+
 > **NOTE** If the method does not create valid code this will damage the VRL project! Always carefully design and test your implementations of this method!
 
 
