@@ -86,7 +86,7 @@ The method `getValueAsCode()` returns the code fragment that is necessary to cre
 
 This is necessary to allow VRL-Studio to create source code that is equivalent to a visually defined component.
 
-**Example:**
+**Example: (click [here](resources/vrlp/code-generation-01.vrlp) to download the VRL project)**
 
 [[resources/img/code-generation-01.png|alt=<br>Visual Component|align=center|width=450px]]
 
