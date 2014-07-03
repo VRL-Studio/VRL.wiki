@@ -168,10 +168,4 @@ The `getValueAsCode()` method might look like this:
         return VLangUtils.addEscapesToCode(sb.toString());
     }
 
-If the string generation is very complex it is advised to add that functionality to a constructor or factory method, e.g.:
-
-    DataObjFactory.newDataObj("1,2,3")
-
-or to create a code generator (if the value object is used by different type representations):
-
-    String code = CodeGenerator.generateCode(dataObj)
+> **NOTE:** If the string generation is very complex it is advised to add that functionality to a constructor or factory method, e.g. `DataObjFactory.newDataObj("1,2,3")` or to create a code generator (if the value object is used by different type representations): `String code = CodeGenerator.generateCode(dataObj)`
