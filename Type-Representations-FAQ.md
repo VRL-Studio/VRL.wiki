@@ -122,4 +122,48 @@ For complex types it's necessary to call a constructor or a factory method.
 
 > **NOTE** If the method does not create valid code this will damage the VRL project! Always carefully design and test your implementations of this method!
 
+**A complex Example:**
 
+Consider the following value class:
+
+    public class DataObj {
+      private int[] data;
+
+      public DataObj(int[] data) {
+        this.data = data;
+      }
+
+      public int[] getData() {
+          return this.data;
+      }
+
+      // ...
+    }
+
+The `getValueAsCode()` method might look like this:
+
+    @Override
+    public String getValueAsCode() {
+        
+        // type checked in getValue() method
+        DataObj obj = (DataObj) getValue();
+
+        if(obj==null) {
+          return "null";
+        }
+
+        StringBuilder sb = new StringBuilder();
+        
+        sb.append("new DataObj([");
+        
+        for (int i = 0; i < obj.data.length; i++) {
+            if (i > 0) {
+                sb.append(", ");
+            }
+            sb.append(obj.data[i]);
+        }
+        
+        sb.append("] as int[])");
+        
+        return VLangUtils.addEscapesToCode(sb.toString());
+    }
