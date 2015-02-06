@@ -12,3 +12,13 @@ Example:
 Note however, the options string can be any Groovy code.
 
 
+## public void setElementInputInfo(ParamInfo info)
+Consider the case, when you have developed a new type representation, e. g. FooType.
+Now, consider you want to have an array-like type of TypeFoo, e. g. FooArrayType.
+
+If your type FooType has options, e. g. cols and rows which you use in options in an ParamInfo annotation,
+and you want to pass these options from the FooArrayType to the FooType (which is one element of the array) then the setElementInputInfo can be used, to set these options for the elements.
+
+Example: 
+Implement ParamInfo interface or make use of DefaultParamInfo, i. e.
+setElementInputInfo(new DefaultParamInfo("", "cols=COLS;rows=ROWS", "default"), or just implement a custom ParamInfo class, i. e. FooParaminfo implements ParamInfo.
