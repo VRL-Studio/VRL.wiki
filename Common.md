@@ -22,3 +22,9 @@ and you want to pass these options from the FooArrayType to the FooType (which i
 Example: 
 Implement ParamInfo interface or make use of DefaultParamInfo, i. e.
 setElementInputInfo(new DefaultParamInfo("", "cols=COLS;rows=ROWS", "default"), or just implement a custom ParamInfo class, i. e. FooParaminfo implements ParamInfo.
+
+
+# Questions
+## Can one use @OutputInfo and @MethodInfo in conjunction?
+
+No, the very last annotation in sequence overrides all the previous annotations; at least for me.
