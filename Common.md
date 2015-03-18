@@ -28,3 +28,7 @@ setElementInputInfo(new DefaultParamInfo("", "cols=COLS;rows=ROWS", "default"), 
 ## Can one use @OutputInfo and @MethodInfo in conjunction?
 
 No, the very last annotation in sequence overrides all the previous annotations; at least for me.
+
+## How to add a certain method automatically / make visible on the canvas when a component is dragged onto the canvas?
+
+Use hide=false in the @MethodInfo annotation of the given method.
