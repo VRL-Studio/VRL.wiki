@@ -175,5 +175,5 @@ The `getValueAsCode()` method might look like this:
 The TypeRepresentation class is annotated with a `@TypeInfo`. The reflection API gives access to this information. The following example does this for the `IntegerType` representation.
 
 ```Java
-IntegerType.class.getAnnotation(TypeInfo.class).type()
+Class<?> representedType = IntegerType.class.getAnnotation(TypeInfo.class).type()
 ```
