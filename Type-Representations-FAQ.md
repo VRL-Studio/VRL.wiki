@@ -169,3 +169,7 @@ The `getValueAsCode()` method might look like this:
     }
 
 > **NOTE:** If the string generation is very complex it is advised to add that functionality to a constructor or factory method, e.g. `DataObjFactory.newDataObj("1,2,3")` or to create a code generator (if the value object is used by different type representations): `String code = CodeGenerator.generateCode(dataObj)`
+
+##### How to get the type a TypeRepresentation represents?
+
+TODO
